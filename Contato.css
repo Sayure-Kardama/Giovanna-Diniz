@@ -1,0 +1,98 @@
+/*seletor universa para definir o fundo*/
+
+* body {
+  background-image: url(imgcontato/Fundo.png);
+  background-color: #6cbe01;
+  background-position: center;
+  min-width: 100%;
+  min-height: 100%;
+  position: static;
+  background-size: cover; 100%;
+
+
+
+/*Definindo e programando o menu :) */
+.container {
+  margin-top: 3px;
+  margin-bottom: 3px;
+
+  nav ul {
+    list-style: none;
+    background-color: #6cbe01;
+    height: 30px;
+  }
+  nav li {
+    display: inline;
+  }
+
+  nav ul li a {
+    padding: 15px;
+    font-size: 19px;
+    color: black;
+    border-radius: 30px;
+    transition: 0.6s;
+  }
+
+  nav ul li a:hover {
+    background-color: #ffffff;
+  }
+}
+
+/*Apenas preenchendo a logo*/
+
+header {
+  background-color: #6cbe01;
+}
+ /*definindo o css do formulário de contato*/
+.container-central{
+  max-width: 500px;
+  margin: 2.5rem auto;
+  background-color: #6cbe01;
+  padding: 2.5rem;
+  border: 1rem;
+  box-shadow: 1px 1px 5px rgb(6, 146, 46);
+}
+
+.container-central h1{
+  margin-bottom: 1.5rem;
+}
+
+.container-central form {
+  display: flex;
+  flex-direction: column;
+}
+
+.container-central form input{
+  padding: 0.5rem;
+  border: 1px solid rgb(6, 146, 46);
+  outline: 0;
+  margin-bottom: 1rem;
+
+}
+
+.container-central form textarea{
+min-height: 150px;
+}
+
+.container-central form button{
+  padding: 1rem;
+  margin: 1rem auto 0;
+  background-color: rgb(66, 146, 88);
+  border: transparent;
+  font: 20pt;
+  cursor: pointer;
+  border-radius: o.2rem;
+  color: white;
+}
+
+.container-central form bottom:hover{
+  background-color: rgb(93, 180, 118);
+}
+
+/*definindo a margem do Body nas laterais*/
+
+margin: 25px;
+margin-width: 50px;
+margin-height: 50px;
+}
+

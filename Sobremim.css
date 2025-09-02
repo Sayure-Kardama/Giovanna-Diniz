@@ -1,0 +1,91 @@
+/*seletor universal para especificar o fundo (neste caso somente do body)*/
+* body {
+  background-image: url(imgsobremim/Fundo.png);
+  background-color: #87b8b0;
+  background-position: center;
+  position: static;
+  background-size: cover;
+}
+
+/*definindo o CSS do Body*/
+
+body {
+  /*Definindo e programando o menu :) */
+  .container {
+    margin-top: 3px;
+    margin-bottom: 3px;
+
+    nav ul {
+      list-style: none;
+      background-color: #396301;
+      height: 30px;
+    }
+    nav li {
+      display: inline;
+    }
+
+    nav ul li a {
+      padding: 15px;
+      font-size: 19px;
+      color: black;
+      border-radius: 30px;
+      transition: 0.6s;
+    }
+
+    nav ul li a:hover {
+      background-color: #ffffff;
+    }
+  }
+
+  /*Apenas preenchendo a logo*/
+
+  header {
+    background-color: #396301;
+  }
+
+  /*definindo a margem do Body nas laterais*/
+
+  margin: 25px;
+  margin-width: 50px;
+  margin-height: 50px;
+
+  /*definindo como sera apresentado os titulos*/
+
+  h2 {
+    font-size: 40px;
+    background-color: #ffffff;
+    border: 10px solid #ffffff;
+  }
+
+  /*definindo como será o paragravo de apresentação*/
+
+  div.paragrafo {
+    background-color: #87b8b0;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 10px solid #005b1a;
+    padding: 15px;
+    color: #87b8b0;
+    background-position: 100%;
+    text-align: justify;
+    font-size: serif;
+    color: black;
+    font-size: 23px;
+  }
+
+  /*definindo como é apresentado a lista não ordenada*/
+
+  div.lista {
+    background-color: #87b8b0;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 10px solid #005b1a;
+    padding: 15px;
+    color: #87b8b0;
+    background-position: 100%;
+    text-align: justify;
+    font-size: serif;
+    color: black;
+    font-size: 23px;
+  }
+}

@@ -1,0 +1,55 @@
+/*seletor universa para definir o fundo*/
+
+* body {
+  background-image: url(imgportifolio/Fundo.png);
+  background-color: #5fa503;
+  background-position: center;
+  min-width: 100%;
+  min-height: 100%;
+  position: static;
+  background-size: cover; 100%;
+
+  .cente{
+  size:z 160px;
+  }
+
+
+/*Definindo e programando o menu :) */
+.container {
+  margin-top: 3px;
+  margin-bottom: 3px;
+
+  nav ul {
+    list-style: none;
+    background-color: #5fa503;
+    height: 30px;
+  }
+  nav li {
+    display: inline;
+  }
+
+  nav ul li a {
+    padding: 15px;
+    font-size: 19px;
+    color: black;
+    border-radius: 30px;
+    transition: 0.6s;
+  }
+
+  nav ul li a:hover {
+    background-color: #ffffff;
+  }
+}
+
+/*Apenas preenchendo a logo*/
+
+header {
+  background-color: #5fa503;
+}
+
+/*definindo a margem do Body nas laterais*/
+
+margin: 25px;
+margin-width: 50px;
+margin-height: 50px;
+}

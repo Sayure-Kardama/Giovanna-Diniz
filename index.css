@@ -1,0 +1,25 @@
+* {
+  body {
+    line-height: 2.5;
+    header {
+      background-color: #155651;
+      #Logo {
+        max-height: 80px;
+      }
+    }
+
+    background-color: #155651;
+    background-image: url(imghome/Fundoraposa.png), url(imghome/Fundo.png);
+    background-position: bottom 15% right, center;
+    background-size: 45%, cover;
+    background-repeat: no-repeat, no-repeat;
+    background-attachment: local, fixed;
+
+    .Menu:hover {
+      background-color: #155651;
+      transition: 0.6s;
+      transform: scale(1.2);
+      cursor: pointer;
+    }
+  }
+}
